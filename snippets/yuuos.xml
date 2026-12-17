@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  YUUOS 1.0 ("Sora") — Custom Manifest Snippet
+  Base: RisingOS-Revived (Android 15 / fifteen) + TrebleDroid GSI (arm64-ab)
+  Primary Target: Infinix Hot 60 Pro (MediaTek Helio G200, 1224x2720 AMOLED 144Hz)
+-->
+<manifest>
+  <!-- TrebleDroid remote for Project Treble arm64-ab GSI builds -->
+  <remote name="trebledroid"
+          fetch="https://github.com/TrebleDroid/"
+          sync-c="true"
+          sync-j="4" />
+
+  <!--
+    Ganti <GITHUB_USERNAME> dengan username GitHub kamu setelah push repo vendor_yuu:
+    <remote name="yuuos"
+            fetch="https://github.com/<GITHUB_USERNAME>/"
+            sync-c="true"
+            sync-j="4"
+            revision="refs/heads/fifteen" />
+  -->
+
+  <!-- TrebleDroid GSI Device Tree & Hardware Overlay -->
+  <project path="device/phh/treble" name="device_phh_treble" remote="trebledroid" revision="android-15.0" />
+  <project path="vendor/hardware_overlay" name="vendor_hardware_overlay" remote="trebledroid" revision="pie" />
+  <project path="treble_app" name="treble_app" remote="trebledroid" revision="master" />
+
+  <!--
+    Aktifkan baris di bawah setelah kamu push folder rom/vendor/yuu ke GitHub:
+    <project path="vendor/yuu" name="android_vendor_yuu" remote="yuuos" />
+  -->
+</manifest>
