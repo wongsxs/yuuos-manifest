@@ -11,22 +11,18 @@
           sync-c="true"
           sync-j="4" />
 
-  <!--
-    Ganti <GITHUB_USERNAME> dengan username GitHub kamu setelah push repo vendor_yuu:
-    <remote name="yuuos"
-            fetch="https://github.com/<GITHUB_USERNAME>/"
-            sync-c="true"
-            sync-j="4"
-            revision="refs/heads/fifteen" />
-  -->
+  <!-- YUUOS Official Remote -->
+  <remote name="yuuos"
+          fetch="https://github.com/wongsxs/"
+          sync-c="true"
+          sync-j="4"
+          revision="refs/heads/fifteen" />
 
   <!-- TrebleDroid GSI Device Tree & Hardware Overlay -->
   <project path="device/phh/treble" name="device_phh_treble" remote="trebledroid" revision="android-15.0" />
   <project path="vendor/hardware_overlay" name="vendor_hardware_overlay" remote="trebledroid" revision="pie" />
   <project path="treble_app" name="treble_app" remote="trebledroid" revision="master" />
 
-  <!--
-    Aktifkan baris di bawah setelah kamu push folder rom/vendor/yuu ke GitHub:
-    <project path="vendor/yuu" name="android_vendor_yuu" remote="yuuos" />
-  -->
+  <!-- YUUOS Vendor, Overlays & YUU Island SystemUI Module -->
+  <project path="vendor/yuu" name="android_vendor_yuu" remote="yuuos" />
 </manifest>

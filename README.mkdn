@@ -17,10 +17,9 @@
 ## Cara Sync & Build (WSL2 Ubuntu 24.04 / Linux)
 
 ### 1. Inisialisasi Repo
-Ganti `<GITHUB_USERNAME>` dengan username GitHub kamu setelah push repositori ini:
 ```bash
 mkdir -p ~/yuuos-aosp && cd ~/yuuos-aosp
-repo init -u https://github.com/<GITHUB_USERNAME>/yuuos-manifest.git -b fifteen-yuuos --git-lfs
+repo init -u https://github.com/wongsxs/yuuos-manifest.git -b fifteen-yuuos --git-lfs
 ```
 
 ### 2. Sync Source Tree
